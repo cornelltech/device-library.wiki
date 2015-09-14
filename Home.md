@@ -58,7 +58,7 @@
 ![Sphero 2.0](http://cdn.shopify.com/s/files/1/0170/5178/products/spheroboxnadproduct_1024x1024.png?v=1441098425)
 
 ---
-### [Sphero Ollie](/Sphero-Ollie-Robot)
+### [[Sphero Ollie|Sphero-Ollie-Robot]
 ![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/products/graphic-ollie-open-box-1_1024x1024.png?v=1441097911)
 
 ---
