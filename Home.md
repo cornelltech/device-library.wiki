@@ -3,9 +3,11 @@
 
 ---
 
-### [[adidas® miCoach Smart Ball‎|Adidas-miCoach-Soccer-Ball]]
-![miCoach](http://micoach.adidascdn.com/loassets/images/smartball/features.png?v9)
+### [[adidas® miCoach Smart Ball
+![miCoach](http://micoach.adidascdn.com/loassets/images/smartball/features.png?v9)‎|Adidas-miCoach-Soccer-Ball]]
+
 ---
+
 ## [Adobe Ink & Slide]()
 ![Adobe](http://cdn.studiodaily.com/wp-content/uploads/2014/06/1920_adobe-ink-slide.jpg)
 
