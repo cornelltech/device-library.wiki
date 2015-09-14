@@ -1,3 +1,3 @@
-* [Devices]()
-    - [[adidas® miCoach Smart Ball|Adidas-miCoach-Soccer-Ball]]
-    - [[Sphero Ollie|Sphero-Ollie-Robot]]
+[Devices]()
+* [[adidas® miCoach Smart Ball|Adidas-miCoach-Soccer-Ball]]
+* [[Sphero Ollie|Sphero-Ollie-Robot]]
