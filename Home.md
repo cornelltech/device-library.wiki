@@ -1,9 +1,11 @@
 Welcome to the Cornell Tech Device Library wiki!
 
-# Devices
+## Devices
 
-## [94Fifty Smart Basketball]()
-![94Fifty](http://i.livescience.com/images/i/000/062/624/original/94Fifty-basketball-140214.jpg?1392414883)
+### [94Fifty Smart Basketball]()
+![94Fifty](http://www.sportsfeelgoodstories.com/wp-content/uploads/2014/01/Screen-shot-2014-01-12-at-5.30.20-PM.png)
+
+---
 
 ## [adidas® miCoach Smart Ball‎](/Adidas-miCoach-Soccer-Ball)
 ![miCoach](http://micoach.adidascdn.com/loassets/images/smartball/features.png?v9)
