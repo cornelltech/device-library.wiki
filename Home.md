@@ -1,3 +1,22 @@
+# New Devices - 10/21/2015
+
+### [WeMo® LED Lighting Starter Set]()
+![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)
+
+### [Belkin WeMo Insight Switch]()
+![]()
+
+### [Belkin WeMo Light Switch]()
+
+### [Belkin WeMo Maker]()
+
+### [Mattel Mindflex Game]()
+
+### [Apple iPhone 4]()
+
+### [Google Cardboard]()
+
+# Device Library Inventory
 ### [94Fifty Smart Basketball]()
 ![94Fifty](http://www.sportsfeelgoodstories.com/wp-content/uploads/2014/01/Screen-shot-2014-01-12-at-5.30.20-PM.png)
 
@@ -30,10 +49,6 @@
 ![Sprout](https://sprout.hp.com/us/wp-content/uploads/sites/43/2015/03/productSprout.png)
 
 ---
-### [Narrative Clip]()
-![Clip](http://cdn1.tnwcdn.com/wp-content/blogs.dir/1/files/2014/02/The-Narrative-Clip.png)
-
----
 ### [Occulus DK2]()
 ![Occulus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
 
@@ -48,14 +63,6 @@
 ---
 ### [Ring™ Video Doorbell]()
 ![Ring](http://www.thegreenhead.com/imgs/ring-video-smart-doorbell-1.jpg)
-
----
-### [SmartThings Smart Home Starter Kit]()
-![SmartThings](http://static3.businessinsider.com/image/52f7aa2869bedd582a35704b-480/smartthings-starter-kit.jpg)
-
----
-### [Sphero 2.0]()
-![Sphero 2.0](http://cdn.shopify.com/s/files/1/0170/5178/products/spheroboxnadproduct_1024x1024.png?v=1441098425)
 
 ---
 ### [[Sphero Ollie|Sphero-Ollie-Robot]]
@@ -78,5 +85,3 @@
 ![SOCCKET](http://cdn.shopify.com/s/files/1/0704/0421/products/UnchartedPlay_SOCCKET_008.jpg?v=1423243730)
 
 ---
-### [WeMo® LED Lighting Starter Set]()
-![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)
