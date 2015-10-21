@@ -1,20 +1,34 @@
 # New Devices - 10/21/2015
+### [Google Cardboard]()
+Thanks Omri Sass (CM'17) for donation!
+![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)
 
+---
+### [Apple iPhone 4]()
+Thanks Yang Hu (CS'16) for donation!
+![iPhone](http://cdn.theatlantic.com/static/mt/assets/science/iphone-4-white.jpg)
+
+---
 ### [WeMo® LED Lighting Starter Set]()
 ![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)
 
-### [Belkin WeMo Insight Switch]()
-![]()
+---
+### [WeMo® Insight Switch]()
+![Insight](http://the-gadgeteer.com/wp-content/uploads/2013/10/wemo-insight-switch.jpg)
 
-### [Belkin WeMo Light Switch]()
+---
+### [WeMo® Light Switch]()
+![Light](http://main.designyoutrust.netdna-cdn.com/wp-content/uploads/2013/08/wemo-light-switch-large-650x444.jpg)
 
-### [Belkin WeMo Maker]()
+---
+### [WeMo® Maker]()
+![Maker](http://cache-www.belkin.com/resources/img/overview/F7C043/WEMO-MAKER_rgb.png)
 
+---
 ### [Mattel Mindflex Game]()
+![Mindflex](http://www.mindtecstore.com/images/stories/virtuemart/product/mindflex_7.jpg)
 
-### [Apple iPhone 4]()
-
-### [Google Cardboard]()
+---
 
 # Device Library Inventory
 ### [94Fifty Smart Basketball]()
