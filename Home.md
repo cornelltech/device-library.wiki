@@ -1,3 +1,6 @@
+- For checking out devices, email Tamika tm497@cornell.edu
+- For requesting new devices or any other questions, email Joanna rz258@cornell.edu (CM'16) or Sindhu sb2354@cornell.edu (CM'17)
+
 # New Devices - 10/21/2015
 ### [Google Cardboard]()
 *Thanks Omri Sass (CM'17) for donation!*
