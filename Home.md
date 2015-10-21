@@ -1,12 +1,12 @@
 # New Devices - 10/21/2015
 ### [Google Cardboard]()
-Thanks Omri Sass (CM'17) for donation!
+*Thanks Omri Sass (CM'17) for donation!*
 ![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)
 
 ---
 ### [Apple iPhone 4]()
-Thanks Yang Hu (CS'16) for donation!
-![iPhone](http://cdn.theatlantic.com/static/mt/assets/science/iphone-4-white.jpg)
+*Thanks Yang Hu (CS'16) for donation!*
+![iPhone](http://i.ebayimg.com/images/i/330629123334-0-1/s-l1000.jpg)
 
 ---
 ### [WeMo® LED Lighting Starter Set]()
