@@ -22,7 +22,7 @@
 
 ---
 ### [WeMo® Maker]()
-![Maker](http://cache-www.belkin.com/resources/img/overview/F7C043/WEMO-MAKER_rgb.png)
+![Maker](https://9to5toys.files.wordpress.com/2014/11/belkin-wemo-possibilites.jpg)
 
 ---
 ### [Mattel Mindflex Game]()
@@ -30,7 +30,7 @@
 
 ---
 
-# Device Library Inventory
+# Cornell Tech Device Library Inventory
 ### [94Fifty Smart Basketball]()
 ![94Fifty](http://www.sportsfeelgoodstories.com/wp-content/uploads/2014/01/Screen-shot-2014-01-12-at-5.30.20-PM.png)
 
