@@ -6,11 +6,11 @@ WeMo is a growing family of innovative, easy-to-use products that use mobile int
 
 Website: http://www.belkin.com/us/p/P-F5Z0489/
 
+[iOS app](https://itunes.apple.com/us/app/wemo/id511376996?mt=8&ign-mpt=uo%3D4)
+
+[Android app](https://play.google.com/store/apps/details?id=com.belkin.wemoandroid)
+
 Package Includes:
 - Two WeMo Smart LED Bulbs
 - WeMo Link
 - Quick Install Guide
-
-[iOS app](https://itunes.apple.com/us/app/wemo/id511376996?mt=8&ign-mpt=uo%3D4)
-
-[Android app](https://play.google.com/store/apps/details?id=com.belkin.wemoandroid)
