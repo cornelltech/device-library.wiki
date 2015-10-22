@@ -35,9 +35,8 @@ The Wi-Fi® enabled WeMo Light Switch allows you to turn lights on and off from 
 Website: http://www.belkin.com/us/F7C030/p/P-F7C030/
 
 # WeMo® Maker
+![Maker](https://9to5toys.files.wordpress.com/2014/11/belkin-wemo-possibilites.jpg)
 
 WeMo Maker lets you control low-voltage electronics devices with a smartphone or tablet. Perfect for inventors and tinkerers, it's easy to use and works over your own home's Wi-Fi network. Turn things on and off, put them on schedules, or connect them to sensors that let you do even more. Like program your sprinklers to stay off when rain is forecast, or set watering schedules when you go out of town.
-
-![Maker](https://9to5toys.files.wordpress.com/2014/11/belkin-wemo-possibilites.jpg)
 
 Website: http://www.belkin.com/us/F7C043/p/P-F7C043/
