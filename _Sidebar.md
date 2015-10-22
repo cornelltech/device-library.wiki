@@ -7,4 +7,4 @@
 * [[Apple iPhone 4|Apple-iPhone-4]]
 * [[Google Cardboard|Google-Cardboard]]
 * [[Sphero Ollie|Sphero-Ollie]]
-* [[WeMo® Home|WeMo-Home]]
+* [[WeMo® Home|WeMo®-Home]]
