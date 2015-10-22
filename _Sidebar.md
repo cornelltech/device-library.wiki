@@ -5,4 +5,4 @@
 -
 * [[adidas® miCoach Smart Ball|Adidas-miCoach-Soccer-Ball]]
 * [[Google Cardboard|Google-Cardboard]]
-* [[Sphero Ollie|Sphero-Ollie-Robot]]
+* [[Sphero Ollie|Sphero-Ollie]]
