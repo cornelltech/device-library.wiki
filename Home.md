@@ -4,7 +4,7 @@
 ## New Additions - 10/21/2015
 ### [[Google Cardboard|Google-Cardboard]]
 *Thanks Omri Sass (CM'17) for donating them!*
-[[![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)|Google-Cardboard]]
+[![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)](Google-Cardboard)
 
 ---
 ### [Apple iPhone 4]()
