@@ -8,11 +8,9 @@ Website: http://www.sphero.com/ollie
 
 SDKs & APIs: http://sdk.sphero.com/
 
-## Android app
-- [Ollie by Sphero](https://play.google.com/store/apps/details?id=com.orbotix.olliebysphero&hl=en)
+[Android app](https://play.google.com/store/apps/details?id=com.orbotix.olliebysphero&hl=en)
 
-## iOS app
-- [Ollie by Sphero](https://itunes.apple.com/us/app/ollie-app/id908850579?mt=8)
+[iOS app](https://itunes.apple.com/us/app/ollie-app/id908850579?mt=8)
 
 # Comments
 
