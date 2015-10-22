@@ -1,6 +1,6 @@
 WeMo is a growing family of innovative, easy-to-use products that use mobile internet to control your home electronics, power, water, and Wi-Fi right from your smartphone or tablet. WeMo also works with IFTTT, connecting your home electronics to a whole world of online apps. Discover WeMo's new vision, and learn how WeMo can make life simpler, smarter, and whole lot more magical.
 
-*Donated*
+*Donated by company*
 
 Website: http://www.belkin.com/us/Products/home-automation/c/wemo-home-automation/
 
