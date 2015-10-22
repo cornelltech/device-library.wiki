@@ -8,12 +8,11 @@ Website: https://www.google.com/get/cardboard/apps/
 
 SDKs & APIs: https://developers.google.com/cardboard/?hl=en
 
-- [Youtube cardboard mode](https://www.youtube.com/360)
-- StreetView cardboard mode
-
 ## Android apps
 - [Google Play Store Cardboard page](https://play.google.com/store/apps/collection/promotion_3001011_cardboard_featured_apps)
 - [Official Cardboard App](https://play.google.com/store/apps/details?id=com.google.samples.apps.cardboarddemo)
+- [Youtube cardboard mode](https://www.youtube.com/360)
+- StreetView cardboard mode
 
 ### Games
 - [Proton pulse](https://play.google.com/store/apps/details?id=com.ZeroTransform.ProtonPulse)
