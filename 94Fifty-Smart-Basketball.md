@@ -4,6 +4,8 @@ The word’s first smart basketball measures any forces applied to it – spin, 
 
 Price: $180
 
+Size: 7
+
 Website: http://www.94fifty.com/learn-more/smart-basketball/
 
 [iOS app](https://itunes.apple.com/us/app/94fifty-basketball/id724955707?mt=8&ign-mpt=uo%3D4)
