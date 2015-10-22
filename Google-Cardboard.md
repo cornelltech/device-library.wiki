@@ -1,6 +1,6 @@
 ![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)
 
-*Thanks Omri Sass for donating them!*
+*Thanks Omri Sass (CM'17) for donating them!*
 
 Quantity: 2
 
