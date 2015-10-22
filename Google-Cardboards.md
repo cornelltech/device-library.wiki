@@ -24,4 +24,4 @@ Quantity: 2
 
 ## iOS
 - [Cardboard App](https://itunes.apple.com/us/app/google-cardboard/id987962261?mt=8)
-- [Proton Pulse](https://itunes.apple.com/us/app/proton-pulse-for-google-cardboard/id1002739417?mt=8) which is rather cool :-)
+- [Proton Pulse](https://itunes.apple.com/us/app/proton-pulse-for-google-cardboard/id1002739417?mt=8)
