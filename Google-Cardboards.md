@@ -5,6 +5,7 @@
 Quantity: 2
 
 Website: https://www.google.com/get/cardboard/apps/
+SDKs & APIs: https://developers.google.com/cardboard/?hl=en
 
 - [Youtube cardboard mode](https://www.youtube.com/360)
 - StreetView cardboard mode
@@ -29,6 +30,3 @@ Website: https://www.google.com/get/cardboard/apps/
 ## iOS apps
 - [Cardboard App](https://itunes.apple.com/us/app/google-cardboard/id987962261?mt=8)
 - [Proton Pulse](https://itunes.apple.com/us/app/proton-pulse-for-google-cardboard/id1002739417?mt=8)
-
-# Developers
-[Google developers](https://developers.google.com/cardboard/?hl=en)
