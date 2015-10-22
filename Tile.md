@@ -6,6 +6,6 @@ Price: $180
 
 Website: https://www.thetileapp.com/
 
-Android app: https://play.google.com/store/apps/details?id=com.thetileapp.tile
+[Android app](https://play.google.com/store/apps/details?id=com.thetileapp.tile)
 
-iOS app: https://itunes.apple.com/app/id664939913
+[iOS app](https://itunes.apple.com/app/id664939913)
