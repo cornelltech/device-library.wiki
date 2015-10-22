@@ -2,7 +2,7 @@
 - For requesting new devices or any other questions, email Joanna rz258@cornell.edu (CM'16) or Sindhu sb2354@cornell.edu (CM'17)
 
 ## New Additions - 10/21/2015
-### [Google Cardboards]()
+### [[Google Cardboard|Google-Cardboard]]
 *Thanks Omri Sass (CM'17) for donating them!*
 ![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)
 
@@ -86,8 +86,8 @@
 ![SmartThings](http://static3.businessinsider.com/image/52f7aa2869bedd582a35704b-480/smartthings-starter-kit.jpg)
 
 ---
-### [[Sphero Ollie|Sphero-Ollie-Robot]]
-![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/products/graphic-ollie-open-box-1_1024x1024.png?v=1441097911)
+### [[Sphero Ollie|Sphero-Ollie]]
+![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/files/productpackagingrender_option1_infosheet_grande.png?6016)
 
 ---
 ### [SYMA X5C-W 4CH 2.4G Quadcopter with Camera]()
