@@ -8,11 +8,9 @@ Size: 5
 
 Website: http://micoach.adidas.com/smartball/
 
-##Android app
-- [adidas Smart Ball](https://play.google.com/store/apps/details?id=com.adidas.smartball)
+[Android app](https://play.google.com/store/apps/details?id=com.adidas.smartball)
 
-##iOS app
-- [adidas Smart Ball](https://itunes.apple.com/us/app/micoach-smart-ball/id876887276?mt=8)
+[iOS app](https://itunes.apple.com/us/app/micoach-smart-ball/id876887276?mt=8)
 
 # Comments
 *Sam Raudabaugh | 8/29/15*
