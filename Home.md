@@ -82,6 +82,10 @@
 ![Ring](http://www.thegreenhead.com/imgs/ring-video-smart-doorbell-1.jpg)
 
 ---
+### [SmartThings Smart Home Starter Kit]()
+![SmartThings](http://static3.businessinsider.com/image/52f7aa2869bedd582a35704b-480/smartthings-starter-kit.jpg)
+
+---
 ### [[Sphero Ollie|Sphero-Ollie-Robot]]
 ![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/products/graphic-ollie-open-box-1_1024x1024.png?v=1441097911)
 
