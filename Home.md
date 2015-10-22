@@ -7,29 +7,29 @@
 [![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)](Google-Cardboard)
 
 ---
-### [Apple iPhone 4]()
+### [[Apple iPhone 4|Apple-iPhone-4]]
 *Thanks Yang Hu (CS'16) for donating it!*
-![iPhone](http://i.ebayimg.com/images/i/330629123334-0-1/s-l1000.jpg)
+[![iPhone](http://i.ebayimg.com/images/i/330629123334-0-1/s-l1000.jpg)](Apple-iPhone-4)
 
 ---
-### [WeMo® LED Lighting Starter Set]()
-![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)
+### [[WeMo® LED Lighting Starter Set|WeMo®-Home]]
+[![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)](WeMo®-Home)
 
 ---
-### [WeMo® Insight Switch]()
-![Insight](http://the-gadgeteer.com/wp-content/uploads/2013/10/wemo-insight-switch.jpg)
+### [[WeMo® Insight Switch|WeMo®-Home]]
+[![Insight](http://the-gadgeteer.com/wp-content/uploads/2013/10/wemo-insight-switch.jpg)](WeMo®-Home)
 
 ---
-### [WeMo® Light Switch]()
-![Light](http://main.designyoutrust.netdna-cdn.com/wp-content/uploads/2013/08/wemo-light-switch-large-650x444.jpg)
+### [[WeMo® Light Switch|WeMo®-Home]]
+[![Light](http://main.designyoutrust.netdna-cdn.com/wp-content/uploads/2013/08/wemo-light-switch-large-650x444.jpg)](WeMo®-Home)
 
 ---
-### [WeMo® Maker]()
-![Maker](https://9to5toys.files.wordpress.com/2014/11/belkin-wemo-possibilites.jpg)
+### [[WeMo® Maker|WeMo®-Home]]
+[![Maker](https://9to5toys.files.wordpress.com/2014/11/belkin-wemo-possibilites.jpg)](WeMo®-Home)
 
 ---
-### [Mattel Mindflex Game]()
-![Mindflex](http://www.mindtecstore.com/images/stories/virtuemart/product/mindflex_7.jpg)
+### [Mattel Mindflex Game](Mattel-Mindflex-Game)
+[![Mindflex](http://roguelj.co.uk/wp-content/uploads/2013/03/B001UEUHCG-2-lgm.jpg)](Mattel-Mindflex-Game)
 
 ---
 
