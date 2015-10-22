@@ -1,4 +1,8 @@
-![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/products/graphic-ollie-open-box-1_1024x1024.png?v=1441097911)
+![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/files/productpackagingrender_option1_infosheet_grande.png?6016)
+
+Ollie is the app-controlled robot engineered for speed, programmed for tricks, and customized by you. Launch over the competition at floor-warping speeds. Spin, drift, and flip with app-powered tricks. Then switch up your ride with custom tires and hubcaps.
+
+Price: $100
 
 Website: http://www.sphero.com/ollie
 
