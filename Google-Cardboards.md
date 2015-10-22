@@ -1,4 +1,4 @@
-https://developers.google.com/cardboard/images/one-cardboard.png
+![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)
 
 *Thanks Omri Sass for donating them!*
 
