@@ -2,13 +2,13 @@
 - For requesting new devices or any other questions, email Joanna rz258@cornell.edu (CM'16) or Sindhu sb2354@cornell.edu (CM'17)
 
 ## New Additions - 10/21/2015
-### [Google Cardboard]()
-*Thanks Omri Sass (CM'17) for donation!*
+### [Google Cardboards]()
+*Thanks Omri Sass (CM'17) for donating them!*
 ![Cardboard](https://developers.google.com/cardboard/images/one-cardboard.png)
 
 ---
 ### [Apple iPhone 4]()
-*Thanks Yang Hu (CS'16) for donation!*
+*Thanks Yang Hu (CS'16) for donating it!*
 ![iPhone](http://i.ebayimg.com/images/i/330629123334-0-1/s-l1000.jpg)
 
 ---
