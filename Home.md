@@ -39,7 +39,7 @@
 
 ---
 ### [[adidas® miCoach Smart Ball|Adidas-miCoach-Soccer-Ball]]
-![miCoach](http://micoach.adidascdn.com/loassets/images/smartball/features.png?v9)‎
+[![miCoach](http://micoach.adidascdn.com/loassets/images/smartball/features.png?v9)‎](Adidas-miCoach-Soccer-Ball)
 
 ---
 ### [Adobe Ink & Slide]()
@@ -87,7 +87,7 @@
 
 ---
 ### [[Sphero Ollie|Sphero-Ollie]]
-![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/files/productpackagingrender_option1_infosheet_grande.png?6016)
+[![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/files/productpackagingrender_option1_infosheet_grande.png?6016)](Sphero-Ollie)
 
 ---
 ### [SYMA X5C-W 4CH 2.4G Quadcopter with Camera]()
