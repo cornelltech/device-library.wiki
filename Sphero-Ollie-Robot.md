@@ -12,7 +12,7 @@ SDKs & APIs: http://sdk.sphero.com/
 
 # Comments
 
-* | 8/29/15*
+* Sam Raudabaugh | 8/29/15*
 
 > Connecting to Ollie via official iOS/Android app was flaky at best. Attempts to connect to Ollie via [cylon-ollie node module](https://github.com/hybridgroup/cylon-ollie) were mixed.
 
