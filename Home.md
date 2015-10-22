@@ -34,28 +34,28 @@
 ---
 
 # Cornell Tech Device Library
-### [94Fifty Smart Basketball]()
-![94Fifty](http://www.sportsfeelgoodstories.com/wp-content/uploads/2014/01/Screen-shot-2014-01-12-at-5.30.20-PM.png)
+### [94Fifty Smart Basketball](94Fifty-Smart-Basketball)
+[![94Fifty](http://www.sportsfeelgoodstories.com/wp-content/uploads/2014/01/Screen-shot-2014-01-12-at-5.30.20-PM.png)](94Fifty-Smart-Basketball)
 
 ---
 ### [[adidas® miCoach Smart Ball|Adidas-miCoach-Soccer-Ball]]
 [![miCoach](http://micoach.adidascdn.com/loassets/images/smartball/features.png?v9)‎](Adidas-miCoach-Soccer-Ball)
 
 ---
-### [Adobe Ink & Slide]()
-![Adobe](http://cdn.studiodaily.com/wp-content/uploads/2014/06/1920_adobe-ink-slide.jpg)
+### [Adobe Ink & Slide](Adobe-Ink-&-Slide)
+[![Adobe](http://cdn.studiodaily.com/wp-content/uploads/2014/06/1920_adobe-ink-slide.jpg)](Adobe-Ink-&-Slide)
 
 ---
-### [Amazon Echo]()
-![Echo](http://www.damngeeky.com/wp-content/uploads/2014/11/Amazon-Echo-bluetooth-speaker_2.jpg)
+### [Amazon Echo](Amazon-Echo)
+[![Echo](http://www.damngeeky.com/wp-content/uploads/2014/11/Amazon-Echo-bluetooth-speaker_2.jpg)](Amazon-Echo)
 
 ---
-### [Apple iPad]()
-![iPad](https://9to5mac.files.wordpress.com/2012/10/apple-ipad-mini-pr.jpeg)
+### [Apple iPad](Apple-iPad)
+[![iPad](http://www.zonablack.com/pictures/items/2/1/32.20120420070519967.1.large.png)](Apple-iPad)
 
 ---
-### [Apple Watch]()
-![Apple Watch](http://neurogadget.com/wp-content/uploads/2015/09/apple-watch-1.jpg)
+### [Apple Watch](Apple-Watch)
+[![Apple Watch](http://neurogadget.com/wp-content/uploads/2015/09/apple-watch-1.jpg)](Apple-Watch)
 
 ---
 ### [Canary]()
@@ -64,6 +64,10 @@
 ---
 ### [HP® Sprout]()
 ![Sprout](https://sprout.hp.com/us/wp-content/uploads/sites/43/2015/03/productSprout.png)
+
+---
+### [Narrative Clip](Narrative-Clip)
+[![Clip](http://cdn1.tnwcdn.com/wp-content/blogs.dir/1/files/2014/02/The-Narrative-Clip.png)](Narrative-Clip)
 
 ---
 ### [Occulus DK2]()
@@ -78,8 +82,8 @@
 ![Polaroid Cube](http://photojojo.com/store/awesomeness/productImages/polaroid-cube-camera-a7af.jpg)
 
 ---
-### [Ring™ Video Doorbell]()
-![Ring](http://www.thegreenhead.com/imgs/ring-video-smart-doorbell-1.jpg)
+### [Ring™ Video Doorbell](Ring™-Video-Doorbell)
+[![Ring](http://www.thegreenhead.com/imgs/ring-video-smart-doorbell-1.jpg)](Ring™-Video-Doorbell)
 
 ---
 ### [SmartThings Smart Home Starter Kit]()
@@ -90,12 +94,12 @@
 [![Ollie](http://cdn.shopify.com/s/files/1/0170/5178/files/productpackagingrender_option1_infosheet_grande.png?6016)](Sphero-Ollie)
 
 ---
-### [SYMA X5C-W 4CH 2.4G Quadcopter with Camera]()
-![SYMA](http://ecx.images-amazon.com/images/I/61yasO5d0OL._SL1492_.jpg)
+### [SYMA X5C-W 4CH 2.4G Quadcopter with Camera](SYMA-X5C-W-4CH-2.4G-Quadcopter-with-Camera)
+[![SYMA](http://ecx.images-amazon.com/images/I/61yasO5d0OL._SL1492_.jpg)](SYMA-X5C-W-4CH-2.4G-Quadcopter-with-Camera)
 
 ---
-### [Tile]()
-![Tile](https://www.thetileapp.com//images/phone-with-tile.jpg)
+### [Tile Tracker](Tile)
+[![Tile](https://www.thetileapp.com//images/phone-with-tile.jpg)](Tile)
 
 ---
 ### [Uncharted Play PULSE Jump Rope]()
