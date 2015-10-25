@@ -1,6 +1,7 @@
 - [[Home|]]  
 - [[Policies & Procedures|Policies-and-Procedures]]  
-- [[Contact Information|Contact-Information]]  
+- [[Contact Information|Contact-Information]] 
+- [[Suggest an Addition|Suggest-an-Addition]] 
 
 -
 * [[94Fifty Smart Basketball|94Fifty-Smart-Basketball]]
