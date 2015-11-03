@@ -21,6 +21,10 @@
 [![SGS](http://melita.com/wp-content/uploads/2014/09/Samsung_Galaxy_S5_Front.jpg)](Samsung-Galaxy-S5)
 
 ---
+### [[Google Nexus 9|Google-Nexus-9]]
+[![GN9](http://elementalx.org/wp-content/uploads/2014/11/nexus9.png)](Google-Nexus-9)
+
+---
 ### [[HTC One M7 UL|HTC-One-M7-UL]]
 [![HTC](http://cdn.thedroidguy.com/wp-content/uploads/2015/01/htconem7blue.jpeg)](HTC-One-M7-UL)
 
