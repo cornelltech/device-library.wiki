@@ -25,6 +25,10 @@
 [![GN9](http://elementalx.org/wp-content/uploads/2014/11/nexus9.png)](Google-Nexus-9)
 
 ---
+### [[Google Nexus Player|Google-Nexus-Player]]
+[![GNP](http://image.itdonga.com/files/2014/10/16/004_Ukwvilr.JPG)](Google-Nexus-Player)
+
+---
 ### [[HTC One M7 UL|HTC-One-M7-UL]]
 [![HTC](http://cdn.thedroidguy.com/wp-content/uploads/2015/01/htconem7blue.jpeg)](HTC-One-M7-UL)
 
