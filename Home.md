@@ -21,6 +21,10 @@
 [![SGS](http://melita.com/wp-content/uploads/2014/09/Samsung_Galaxy_S5_Front.jpg)](Samsung-Galaxy-S5)
 
 ---
+### [[HTC One M7 UL|HTC-One-M7-UL]]
+[![HTC](http://cdn.thedroidguy.com/wp-content/uploads/2015/01/htconem7blue.jpeg)](HTC-One-M7-UL)
+
+---
 ### [[LG G3|LG-G3]]
 [![LGG](http://masijee.com/wp-content/uploads/2015/05/Recovery-Mode-on-LG-G3.jpg)](LG-G3)
 
