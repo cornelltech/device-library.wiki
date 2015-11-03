@@ -13,6 +13,10 @@
 [![iPhone](http://i.ebayimg.com/images/i/330629123334-0-1/s-l1000.jpg)](Apple-iPhone-4)
 
 ---
+### [[Samsung Gear Live|Samsung-Gear-Live]]
+[![SGL](http://cdn1.knowyourmobile.com/sites/knowyourmobilecom/files/styles/gallery_wide/public/0/19/gear-live_black-2-1280x852.jpg?itok=ESJ4WchNg)](Samsung-Gear-Live)
+
+---
 ### [[WeMo® LED Lighting Starter Set|WeMo®-Home]]
 [![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)](WeMo®-Home)
 
