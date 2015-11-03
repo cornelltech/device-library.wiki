@@ -17,8 +17,12 @@
 [![SGL](http://cdn1.knowyourmobile.com/sites/knowyourmobilecom/files/styles/gallery_wide/public/0/19/gear-live_black-2-1280x852.jpg?itok=ESJ4WchNg)](Samsung-Gear-Live)
 
 ---
-### [[WeMo® LED Lighting Starter Set|WeMo®-Home]]
-[![WeMo](http://www.belkin.com/images/productmt/820000/372.jpg)](WeMo®-Home)
+### [[Samsung Gear Live|Samsung-Gear-Live]]
+[![SGL](http://cdn1.knowyourmobile.com/sites/knowyourmobilecom/files/styles/gallery_wide/public/0/19/gear-live_black-2-1280x852.jpg?itok=ESJ4WchNg)](Samsung-Gear-Live)
+
+---
+### [[Samsung Galaxy S5|Samsung-Galaxy-S5]]
+[![SGS](www.melita.com/wp-content/uploads/2014/09/Samsung_Galaxy_S5_Front.jpg)](Samsung-Galaxy-S5)
 
 ---
 ### [[WeMo® Insight Switch|WeMo®-Home]]
