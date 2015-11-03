@@ -4,10 +4,10 @@ Gear Live is compatible with any smartphone with Android™ 4.3, Jelly Bean or h
 
 Specifications : 
 
-    *1.63” Super AMOLED
-    *Metal Body
-    *IP 67 Certified Dust and Water Resistant
-    *Compass, Accelerometer, Gyroscope, Heart Rate Sensor
-    *Powered by Android Wear Support
-    *Typical 1 day, Low 2days
-    *Bluetooth 4.0 LE
+- 1.63” Super AMOLED
+- Metal Body
+- IP 67 Certified Dust and Water Resistant
+- Compass, Accelerometer, Gyroscope, Heart Rate Sensor
+- Powered by Android Wear Support
+- Typical 1 day, Low 2days
+- Bluetooth 4.0 LE
