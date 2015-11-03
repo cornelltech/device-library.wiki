@@ -22,7 +22,7 @@
 
 ---
 ### [[LG G3|LG-G3]]
-[![LGG3](http://masijee.com/wp-content/uploads/2015/05/Recovery-Mode-on-LG-G3.jpg)
+[![LGG](http://masijee.com/wp-content/uploads/2015/05/Recovery-Mode-on-LG-G3.jpg)](LG-G3)
 
 ---
 ### [[WeMo® Insight Switch|WeMo®-Home]]
