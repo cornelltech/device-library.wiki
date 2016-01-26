@@ -84,7 +84,7 @@
 
 ---
 ### [HP® Sprout]()
-![Sprout](https://sprout.hp.com/us/wp-content/uploads/sites/43/2015/03/productSprout.png)
+![Sprout](http://static.independent.co.uk/s3fs-public/thumbnails/image/2015/02/13/14/HP-sprout.jpg)
 
 ---
 ### [Narrative Clip](Narrative-Clip)
