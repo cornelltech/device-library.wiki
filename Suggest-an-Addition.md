@@ -1,6 +1,6 @@
-** Raspberry Pi (all)
+**Raspberry Pi (all)**
 
-** Arduino
+**Arduino**
 
 **[xCraft](http://xcraft.io/drone-store/)**
 >Not all drones are created equal
