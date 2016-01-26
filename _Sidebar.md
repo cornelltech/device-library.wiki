@@ -15,6 +15,7 @@
 * [[Mattel Mindflex Game|Mattel-Mindflex-Game]]
 * [[Narrative Clip|Narrative-Clip]]
 * [[Ring™ Video Doorbell|Ring™-Video-Doorbell]]
+* [[Samsung Galaxy S5|Samsung-Galaxy-S5]]
 * [[Samsung Gear Live|Samsung-Gear-Live]]
 * [[Sphero Ollie|Sphero-Ollie]]
 * [[SYMA Quadcopter|SYMA-X5C-W-4CH-2.4G-Quadcopter-with-Camera]]
