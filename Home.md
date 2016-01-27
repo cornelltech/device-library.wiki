@@ -83,7 +83,7 @@
 ![Canary](http://photos2.appleinsidercdn.com/canary-130722-2.jpg)
 
 ---
-### [HP® Sprout]()
+### [HP® Sprout](HP-Sprout)
 ![Sprout](http://static.independent.co.uk/s3fs-public/thumbnails/image/2015/02/13/14/HP-sprout.jpg)
 
 ---
