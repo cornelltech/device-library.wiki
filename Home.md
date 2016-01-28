@@ -123,11 +123,11 @@
 [![Tile](https://www.thetileapp.com//images/phone-with-tile.jpg)](Tile)
 
 ---
-### [Uncharted Play PULSE Jump Rope]()
+### [Uncharted Play PULSE Jump Rope](Uncharted-Play-PULSE-Jump-Rope)
 ![PULSE](https://greensportsblog.files.wordpress.com/2014/05/pulse-ii.png)
 
 ---
-### [Uncharted Play SOCCKET II]() 
+### [Uncharted Play SOCCKET II](Uncharted-Play-SOCCKET-II) 
 ![SOCCKET](http://cdn.shopify.com/s/files/1/0704/0421/products/UnchartedPlay_SOCCKET_008.jpg?v=1423243730)
 
 ---
