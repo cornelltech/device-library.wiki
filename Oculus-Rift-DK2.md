@@ -7,3 +7,5 @@ Rift is unlike anything you’ve ever experienced. Whether you’re stepping int
 Rift uses state of the art displays and optics designed specifically for VR. Its high refresh rate and low-persistence display work together with its custom optics system to provide incredible visual fidelity and an immersive, wide field of view.
 
 Website: https://www.oculus.com/en-us/dk2/
+
+Price: $350 
