@@ -91,11 +91,11 @@
 [![Clip](http://cdn1.tnwcdn.com/wp-content/blogs.dir/1/files/2014/02/The-Narrative-Clip.png)](Narrative-Clip)
 
 ---
-### [Occulus DK2]()
-![Occulus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
+### [Oculus Rift DK2](Oculus-Rift-DK2)
+![Oculus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
 
 ---
-### [Parrot Bebop Drone]()
+### [Parrot Bebop Drone](Parrot-Bebop-Drone)
 ![Bebop Drone](http://media.bestofmicro.com/3/S/470584/original/Parrot-Bebop-01.jpg)
 
 ---
