@@ -99,8 +99,8 @@
 ![Bebop Drone](http://media.bestofmicro.com/3/S/470584/original/Parrot-Bebop-01.jpg)
 
 ---
-### [Polaroid Cube]()
-![Polaroid Cube](http://photojojo.com/store/awesomeness/productImages/polaroid-cube-camera-a7af.jpg)
+### [Polaroid Cube](Polaroid-Cube)
+![Polaroid Cube](https://www.polaroidcube.com/shop/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/p/o/polaroidcube-black_1_.png)
 
 ---
 ### [Ring™ Video Doorbell](Ring™-Video-Doorbell)
