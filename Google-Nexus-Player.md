@@ -1,6 +1,7 @@
 [![GNP](http://image.itdonga.com/files/2014/10/16/004_Ukwvilr.JPG)](Google-Nexus-Player)
 
 Entertainment tailored for you
+
 Apps, games and more, now for your TV
 
 Website: https://www.google.com/nexus/player/
