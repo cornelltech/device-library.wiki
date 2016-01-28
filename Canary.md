@@ -9,24 +9,30 @@ Camera
 - 147° Wide-angle lens
 - Automatic night vision
 - Motion detection
+
 Sensors
 - 3-axis accelerometer
 - Ambient light
 - Capacitive touch
+
 HomeHealth Technology™
 - Temperature
 - Humidity
 - Air quality
+
 Audio & Siren
 - High-quality microphone
 - Built-in speaker
 - 90+ dB siren
+
 Connectivity
 - 2.4GHz Wi-Fi (802.11 b/g/n)
 - Wired Ethernet
+
 Size & Weight
 - Height: 6 in (152.4 mm)
 - Diameter: 3 in (76.2 mm)
 - Weight: 0.87 lb (396 g)
+
 Power
 - 100-240v power supply
