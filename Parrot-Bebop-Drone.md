@@ -15,4 +15,4 @@ Specifications:
 - 30 frames per second
 - Image File Format(s) DNG, RAW
 - Recommended Minimum Age: 14 years
-- Yellow
+- Color Yellow
