@@ -4,9 +4,9 @@ The Smart Home Starter Kit lets you easily see what’s happening at home from w
 
 Website: https://shop.smartthings.com/#!/kits/smart-home-starter-kit
 
-iOS app: https://itunes.apple.com/us/app/smartthings-mobile/id590800740
+[iOS app](https://itunes.apple.com/us/app/smartthings-mobile/id590800740)
 
-Android app: https://play.google.com/store/apps/details?id=com.smartthings.android#?t=W251bGwsMSwxLDIxMiwiY29tLnNtYXJ0dGhpbmdzLmFuZHJvaWQiXQ..
+[Android app](https://play.google.com/store/apps/details?id=com.smartthings.android#?t=W251bGwsMSwxLDIxMiwiY29tLnNtYXJ0dGhpbmdzLmFuZHJvaWQiXQ..)
 
 In-box:
 - SmartThings Hub
