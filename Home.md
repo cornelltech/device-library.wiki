@@ -29,7 +29,7 @@
 [![GNP](http://image.itdonga.com/files/2014/10/16/004_Ukwvilr.JPG)](Google-Nexus-Player)
 
 ---
-### [[HTC One M7 UL|HTC-One-M7-UL]]
+### [[HTC One|HTC-One]]
 [![HTC](http://cdn.thedroidguy.com/wp-content/uploads/2015/01/htconem7blue.jpeg)](HTC-One-M7-UL)
 
 ---
