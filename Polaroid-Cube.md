@@ -1,4 +1,4 @@
-![Polaroid Cube](http://photojojo.com/store/awesomeness/productImages/polaroid-cube-camera-a7af.jpg)
+![Polaroid Cube](https://www.polaroidcube.com/shop/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/p/o/polaroidcube-black_1_.png)
 
 World's Funnest, Cutest Lifestyle Action Camera in Tiny Cubic Package.
 
