@@ -1,6 +1,6 @@
 ![Bebop Drone](http://media.bestofmicro.com/3/S/470584/original/Parrot-Bebop-01.jpg)
 
-*donated by Parrot*
+*Donated by Parrot*
 
 Parrot Bebop Drone is a lightweight yet robust quadricopter with 14 megapixel Full HD 1080p "fisheye" Camera and 3-axes image stabilization
 
