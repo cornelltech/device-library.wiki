@@ -1,4 +1,4 @@
-![Samsung-Galaxy-S5](http://melita.com/wp-content/uploads/2014/09/Samsung_Galaxy_S5_Front.jpg)
+![Samsung-Galaxy-S5](https://9to5toys.files.wordpress.com/2014/04/samsung-galaxy-s5-white1.png?w=704&h=587)
 
 The Samsung Galaxy S5 can be defined by one word: evolution.
 
