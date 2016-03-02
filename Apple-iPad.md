@@ -1,4 +1,4 @@
-![iPad](http://www.zonablack.com/pictures/items/2/1/32.20120420070519967.1.large.png)
+![iPad](https://d3nevzfk7ii3be.cloudfront.net/igi/Mwfvd5qH3sPoRlF1.large)
 
 *Donated*
 
