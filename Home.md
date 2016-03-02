@@ -18,7 +18,7 @@
 
 ---
 ### [[Samsung Galaxy S5|Samsung-Galaxy-S5]]
-[![SGS](http://melita.com/wp-content/uploads/2014/09/Samsung_Galaxy_S5_Front.jpg)](Samsung-Galaxy-S5)
+[![SGS](https://9to5toys.files.wordpress.com/2014/04/samsung-galaxy-s5-white1.png?w=704&h=587)](Samsung-Galaxy-S5)
 
 ---
 ### [[Google Nexus 9 Tablet|Google-Nexus-9-Tablet]]
