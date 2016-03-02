@@ -72,7 +72,7 @@
 
 ---
 ### [Apple iPad](Apple-iPad)
-[![iPad](http://www.zonablack.com/pictures/items/2/1/32.20120420070519967.1.large.png)](Apple-iPad)
+[![iPad](https://d3nevzfk7ii3be.cloudfront.net/igi/Mwfvd5qH3sPoRlF1.large)](Apple-iPad)
 
 ---
 ### [Apple Watch](Apple-Watch)
