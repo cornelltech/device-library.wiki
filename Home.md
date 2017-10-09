@@ -1,4 +1,4 @@
-- Click [here](https://docs.google.com/spreadsheets/d/1kK5UfgKD5qJKQwRpiP9D4_JrgalhXOZEdnWLNRHiIus/edit?usp=sharing) to check device availability
+- Click [here](https://docs.google.com/spreadsheets/d/1K5dyKNrAyVAU44vw3RT6yafp1UgkZGRLVhJ0OxglTW4/edit#gid=0) to check device availability
 - For checking out devices, email Tuyen (tdd27@cornell.edu)
 - For suggesting new additions or any other questions, email Tuyen (tdd27@cornell.edu)
 
