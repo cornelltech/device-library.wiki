@@ -1,6 +1,6 @@
 - Click [here](https://docs.google.com/spreadsheets/d/1K5dyKNrAyVAU44vw3RT6yafp1UgkZGRLVhJ0OxglTW4/edit#gid=0) to check device availability
-- For checking out devices, email Christina Ko (ck449@cornell.edu)
-- For suggesting new additions or any other questions, email Christina Ko (ck449@cornell.edu)
+- For checking out devices, email Tyler (tr362@cornell.edu)
+- For suggesting new additions or any other questions, email Tyler (tr362@cornell.edu)
 
 ## New Additions - 10/21/2015
 ### [[Google Cardboard|Google-Cardboard]]
